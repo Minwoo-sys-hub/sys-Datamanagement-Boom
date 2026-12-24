@@ -1,0 +1,82 @@
+<mxfile host="app.diagrams.net" agent="ChatGPT">
+  <diagram id="attendance-ui" name="Attendance Desktop UI">
+    <mxGraphModel dx="1391" dy="975" grid="1" gridSize="10" guides="1" tooltips="1" connect="0" arrows="0" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="window" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;arcSize=2;" value="" vertex="1">
+          <mxGeometry height="820" width="1340" x="30" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="sidebar" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;" value="" vertex="1">
+          <mxGeometry height="820" width="220" x="30" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="brand" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontStyle=1;fontSize=22;align=center;verticalAlign=middle;" value="CHẤM CÔNG" vertex="1">
+          <mxGeometry height="45" width="190" x="45" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="new" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#111111;strokeWidth=2;fillColor=#EEEEEE;fontStyle=1;fontSize=18;fontFamily=Times New Roman;" value="+  Tạo mới" vertex="1">
+          <mxGeometry height="60" width="170" x="55" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="home" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#111111;strokeWidth=2;fillColor=#EEEEEE;fontStyle=1;fontSize=18;fontFamily=Times New Roman;" value="Trang chủ" vertex="1">
+          <mxGeometry height="55" width="170" x="55" y="238" as="geometry" />
+        </mxCell>
+        <mxCell id="work" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;fontSize=18;fontFamily=Times New Roman;" value="Công việc" vertex="1">
+          <mxGeometry height="55" width="170" x="55" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="schedule" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;fontSize=18;fontFamily=Times New Roman;" value="Lịch biểu" vertex="1">
+          <mxGeometry height="55" width="170" x="55" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="menu" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;fontSize=18;fontFamily=Times New Roman;" value="Menu" vertex="1">
+          <mxGeometry height="55" width="170" x="55" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="headerline" parent="1" style="shape=line;strokeColor=#111111;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry width="1120" x="250" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="profile" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;fontSize=28;" value="○" vertex="1">
+          <mxGeometry height="55" width="55" x="1285" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="checkinbar" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;align=left;spacingLeft=28;fontSize=30;" value="◷" vertex="1">
+          <mxGeometry height="90" width="1060" x="280" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="checkin" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#111111;strokeWidth=2;fillColor=#EEEEEE;fontStyle=1;fontSize=18;fontFamily=Times New Roman;" value="Chấm công" vertex="1">
+          <mxGeometry height="60" width="160" x="1150" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="calendar" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;" value="" vertex="1">
+          <mxGeometry height="450" width="590" x="280" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="month" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontStyle=1;fontSize=24;align=center;verticalAlign=middle;" value="Tháng 12, 2026" vertex="1">
+          <mxGeometry height="45" width="370" x="390" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="week" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontSize=18;align=center;verticalAlign=middle;fontColor=#555555;" value="T6       T7       CN       T2       T3       T4       T5" vertex="1">
+          <mxGeometry height="35" width="550" x="300" y="385" as="geometry" />
+        </mxCell>
+        <mxCell id="days" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontSize=22;align=center;verticalAlign=middle;" value="18       19       20       21       22       23       24" vertex="1">
+          <mxGeometry height="45" width="550" x="300" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="selectedday" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#111111;strokeWidth=2;fillColor=#DDDDDD;fontSize=20;fontStyle=1;" value="21" vertex="1">
+          <mxGeometry height="48" width="48" x="555" y="438" as="geometry" />
+        </mxCell>
+        <mxCell id="actions" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#111111;strokeWidth=2;fillColor=#FFFFFF;" value="" vertex="1">
+          <mxGeometry height="450" width="430" x="910" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="cc" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#111111;strokeWidth=2;fillColor=#EEEEEE;fontStyle=1;fontSize=22;fontFamily=Times New Roman;" value="CC" vertex="1">
+          <mxGeometry height="100" width="105" x="950" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="lb" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#111111;strokeWidth=2;fillColor=#EEEEEE;fontStyle=1;fontSize=22;fontFamily=Times New Roman;" value="LB" vertex="1">
+          <mxGeometry height="100" width="105" x="1075" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="dt" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#111111;strokeWidth=2;fillColor=#EEEEEE;fontStyle=1;fontSize=22;fontFamily=Times New Roman;" value="ĐT" vertex="1">
+          <mxGeometry height="100" width="105" x="1200" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="bc" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#111111;strokeWidth=2;fillColor=#EEEEEE;fontStyle=1;fontSize=22;fontFamily=Times New Roman;" value="BC" vertex="1">
+          <mxGeometry height="100" width="105" x="950" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="dk" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#111111;strokeWidth=2;fillColor=#EEEEEE;fontStyle=1;fontSize=22;fontFamily=Times New Roman;" value="ĐK" vertex="1">
+          <mxGeometry height="100" width="105" x="1075" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="bl" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#111111;strokeWidth=2;fillColor=#EEEEEE;fontStyle=1;fontSize=22;fontFamily=Times New Roman;" value="BL" vertex="1">
+          <mxGeometry height="100" width="105" x="1200" y="500" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
